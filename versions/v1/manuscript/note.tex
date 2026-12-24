@@ -1,0 +1,307 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={When is the Beatty--Stilck Fran\c{c}a bound sharp for trace distance?},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Quantum optimal transport; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{When is the Beatty--Stilck Fran\c{c}a bound sharp for trace distance?}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore; ChronoAI Pte Ltd, Singapore}
+\date{23 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For the open problem of Beatty and Stilck Fran\c{c}a \cite[Sec.~IV.A, p.~15,
+after Eq.~(62), arXiv:2402.16477v2]{beatty}, we prove that order-one
+transport with pure-state trace distance attains its dual bound in finite
+dimension exactly when the states share a positive semidefinite remainder
+and the remaining mass moves in pairs with swapped amplitudes. Each swap
+uses one unit vector in the strictly positive spectral subspace of the
+difference and one in the strictly negative spectral subspace. For distinct
+states, an optimal plan with just one moving pair exists exactly when their
+difference has rank two. With one pure state, equality holds exactly when
+the states commute or their joint support has dimension at most two.
+\end{abstract}
+
+\section{The equality problem}
+Beatty and Stilck Fran\c{c}a write that \textquotedblleft establishing the
+conditions for equality is an important open problem\textquotedblright{}
+\cite[Sec.~IV.A, p.~15, after Proposition~23]{beatty}. For trace distance
+we characterize equality by decomposing both states into pairs that
+saturate the same trace inequality.
+
+Let $\rho,\sigma$ be positive semidefinite matrices of trace one on
+$\mathbb C^n$, $n\ge1$. Write $P_x=xx^*$ for the projector onto a unit vector
+$x$, and $\|A\|_1=\operatorname{Tr}\sqrt{A^*A}$. A plan consists of finitely or
+countably many triples $(q_j,x_j,y_j)$, with unit vectors $x_j,y_j$, $q_j>0$,
+$\sum_jq_j=1$, $\sum_jq_jP_{x_j}=\rho$ and $\sum_jq_jP_{y_j}=\sigma$.
+The order-one cost is $\sum_jq_jd(x_j,y_j)$, where
+\[
+ d(x,y)=\tfrac12\|P_x-P_y\|_1=\sqrt{1-|x^*y|^2}.
+\]
+A pair moves if $P_{x_j}\ne P_{y_j}$ and is stationary otherwise.
+Write $W(\rho,\sigma)$ for the infimum over plans. These are Definitions 8--9
+and Eq.~(81) of \cite{beatty}. Proposition 23, Eq.~(62), bounds $W$ below
+by a dual norm. Proposition 26, Eq.~(82), identifies it for this ground
+metric as $\frac12\|\rho-\sigma\|_1$. Proposition 24(2) gives equality for pure pairs.
+
+For fixed ensembles, Oreshkov and Calsamiglia \cite[Eq.~(28)]{oc} bound
+the distance of the averages by the transport cost. Here the ensembles
+themselves vary. Frenkel's equality test \cite[Lemma~8(b), Remark~9]{fr}
+explains the constraint on a finite plan. The partial trace over the label
+$j$ preserves the trace norm of $\bigoplus_j q_j(P_{x_j}-P_{y_j})$
+iff the images of its positive and negative parts have
+orthogonal ranges. We derive this constraint directly and turn it into a
+decomposition of both states.
+
+\section{Spectral characterization}
+\begin{theorem}\label{thm:main}
+For states $\rho,\sigma$ on $\mathbb C^n$, write $P_x=xx^*$ for unit $x$, $\Delta=\rho-\sigma$, and let $E_+$ and $E_-$ be its strictly
+positive and strictly negative spectral subspaces. For $0<t\le 1$ set
+$a_t=\sqrt{(1+t)/2}$ and $b_t=\sqrt{(1-t)/2}$.
+The least mean pure trace distance satisfies
+ $W(\rho,\sigma)=\tfrac12\|\Delta\|_1$ if and only if
+there exist a common positive semidefinite matrix $R$ and a finite (possibly empty) list of
+weights $w_i>0$, parameters $0<t_i\le1$, and unit vectors
+$u_i\in E_+$, $v_i\in E_-$ such that
+\[
+ \rho=R+\sum_i w_iP_{a_{t_i}u_i+b_{t_i}v_i},\qquad
+ \sigma=R+\sum_i w_iP_{b_{t_i}u_i+a_{t_i}v_i}.
+\]
+\end{theorem}
+
+\begin{proof}
+\emph{Attainment.} The ground metric is continuous on the projective
+space of $\mathbb C^n$ by its overlap formula. Hence Beatty and Stilck
+Fran\c{c}a \cite[Proposition~16, p.~11]{beatty} give an optimal plan with
+at most $2n^2$ pairs, even though the infimum allows countable plans.
+
+\emph{The test and its equality case.} Let $H=\operatorname{sgn}(\Delta)$,
+with value zero on the kernel. Then $-I\le H\le I$ and
+$\operatorname{Tr}(H\Delta)=\|\Delta\|_1$. If $P_x=P_y$, the cost and the
+test both vanish. Otherwise set $A=P_x-P_y$ and $t=d(x,y)>0$. The
+matrix $A$ has rank two and trace zero. Direct expansion gives
+$\operatorname{Tr}(A^2)=2(1-|x^*y|^2)$. Thus its nonzero eigenvalues are
+$t,-t$, with orthonormal eigenvectors $u,v$, and $A=t(P_u-P_v)$.
+In particular,
+\[
+ \tfrac12\operatorname{Tr}(HA)
+    = \tfrac t2 (u^*Hu-v^*Hv) \le t.
+\]
+Equality requires $u^*Hu=1$ and $v^*Hv=-1$. The vanishing quadratic forms
+of $I-H$ and $I+H$, respectively, give $Hu=u$ and $Hv=-v$, i.e.,
+$u\in E_+$ and $v\in E_-$. The converse follows from the same identity.
+
+\emph{The amplitudes.} For $0<t<1$ the two projectors have the same
+relative phase. The swap reflects the equal-prior two-state symmetry in
+\cite[Eqs.~(10), (13)]{bc}. To see this, write the two projectors on
+$\operatorname{span}(u,v)$, which is also $\operatorname{span}(x,y)$, as
+\[
+ P_x=\begin{pmatrix}s&z\\\bar z&1-s\end{pmatrix},\qquad
+ P_y=\begin{pmatrix}s-t&z\\\bar z&1-s+t\end{pmatrix}.
+\]
+Their off-diagonal entries agree because their difference is diagonal.
+Both determinants are zero. Subtracting them yields $t(1-2s+t)=0$,
+so $s=(1+t)/2$ and $|z|=a_tb_t$. Rephase $v$ to make the common entry
+real and nonnegative. At $t=1$ it is already zero. The two projectors
+then have precisely the swapped amplitudes in the statement.
+
+\emph{Necessity.} Summing the test inequality in any plan gives the
+lower bound, since the summands are bounded in absolute value by the
+weights. At equality a finite optimal plan has zero total slack.
+Each positive-weight pair therefore saturates the test. The stationary
+pairs contribute the same positive semidefinite matrix $R$ to both
+marginals. The moving pairs yield the stated finite list.
+
+\emph{Sufficiency.} Diagonalize $R$ to obtain stationary pairs, and add
+the listed moving pairs. All vectors are unit because $E_+\perp E_-$
+and $a_t^2+b_t^2=1$. Tracing a marginal gives total weight one.
+Each moving difference is $t_i(P_{u_i}-P_{v_i})$, so its cost is $t_i$
+and its test is $t_i$ as well. This plan has total cost
+$\tfrac12\operatorname{Tr}(H\Delta)=\tfrac12\|\Delta\|_1$.
+\end{proof}
+
+The subspaces need not determine the rays of $u_i$ and $v_i$. For instance, take $\rho$ to be half the orthogonal projection onto
+a plane in $\mathbb C^3$ and $\sigma$ the projection onto its orthogonal
+complement. For any orthonormal basis of the plane, move mass $1/2$ from
+each basis ray to the complementary ray. The cost and the trace distance
+are both one. Compare the two decompositions in \cite[p.~6, after (14)]{beatty}.
+
+\newpage
+\section{Removing the kernel}
+Only the common remainder can contribute to the columns indexed by the
+kernel of the difference. A Schur complement removes those columns
+without losing the constraint they impose.
+
+\begin{proposition}\label{prop:reduce}
+For distinct states $\rho,\sigma$ on $\mathbb C^n$, write their matrices
+on $\operatorname{ran}(\rho-\sigma)\oplus\ker(\rho-\sigma)$ as
+\[
+ \rho=\begin{pmatrix}A&B\\B^*&C\end{pmatrix},\qquad
+ \sigma=\begin{pmatrix}A'&B\\B^*&C\end{pmatrix}.
+\]
+Let $C^\dagger$ invert $C$ on its range and vanish on its kernel.
+Put $F=BC^\dagger B^*$, $X=A-F$ and $Y=A'-F$. Then $X,Y$ are positive
+semidefinite with common trace $m>0$. The minimum mean pure trace
+distance equals the trace distance for $\rho,\sigma$ if and only if
+it does for $X/m,Y/m$ on $\operatorname{ran}(\rho-\sigma)$.
+\end{proposition}
+\begin{proof}
+Apply Higham's formulation of the generalized Schur complement criterion
+\cite[Theorem~1]{higham} with the kernel block first. For Hermitian $G$,
+\[
+ \begin{pmatrix} C&B^*\\ B&G\end{pmatrix}\ge0
+ \quad\Longleftrightarrow\quad
+ C\ge0,\quad \operatorname{ran} B^*\subseteq\operatorname{ran} C,
+ \quad G\ge BC^\dagger B^*.
+\]
+The first two conditions follow from $\rho\ge0$. Thus in the original
+block order the least positive semidefinite completion of the last
+block column is $S=\left(\begin{smallmatrix}F&B\\B^*&C\end{smallmatrix}\right)$.
+Subtracting $S$ from the two states leaves
+$X\oplus0,Y\oplus0$. Their traces agree and cannot vanish because the
+states differ.
+
+In a decomposition from Theorem~\ref{thm:main}, only $R$ contributes
+to the last block column. Thus $R\ge S$. Subtract $S$, restrict to the
+first summand and divide the remainder and all weights by $m$. The
+strict spectral subspaces are unchanged since $X-Y=A-A'$.
+Conversely, embed the reduced decomposition, multiply by $m$ and add
+$S$ to its remainder.
+\end{proof}
+
+\begin{corollary}\label{cor:rank}
+For states $\rho,\sigma$ on $\mathbb C^n$, the least mean pure trace
+distance equals $\|\rho-\sigma\|_1/2$ if
+$\operatorname{rank}(\rho-\sigma)\le2$ or if $\rho\sigma=\sigma\rho$.
+For distinct states, an optimal plan with exactly one pair of unequal
+pure projectors exists if and only if $\operatorname{rank}(\rho-\sigma)=2$.
+\end{corollary}
+\begin{proof}
+Equal states admit stationary plans. A nonzero traceless Hermitian
+difference of rank at most two has rank two. Proposition~\ref{prop:reduce}
+therefore reduces this case to two dimensions. As in the qubit geometry
+of Martinetti \cite[pp.~8--9, after (4.13)]{mart}, intersect the line
+through the two reduced states with the state space. Its endpoints are
+pure projectors $P,Q$, since positive definite states are interior and
+singular qubit states have rank one. Write the states as $rP+(1-r)Q$
+and $sP+(1-s)Q$. Match common weights and move the excess $|r-s|$
+between $P$ and $Q$. The cost $|r-s|\|P-Q\|_1/2$ equals the trace distance.
+Multiplying these weights by $m$ and adding a spectral decomposition
+of the common completion $S$ from Proposition~\ref{prop:reduce} as stationary pairs gives a plan for the original states.
+Its cost is $m$ times the reduced trace distance, hence
+$\|\rho-\sigma\|_1/2$ since $\rho-\sigma=(X-Y)\oplus0$.
+There is exactly one moving pair. Conversely, with one moving pair
+the difference is a positive multiple of the difference of two distinct
+pure projectors, which has rank two.
+
+For commuting states, take a common eigenbasis and match the smaller
+mass at each vector, as in \cite[Eqs.~(50)--(53)]{oc}. Couple the residual
+masses by their product divided by the total excess when it is positive.
+Distinct basis rays cost one, so the cost equals the total excess,
+$\|\rho-\sigma\|_1/2$.
+\end{proof}
+
+\section{One pure marginal}
+\begin{corollary}\label{cor:pure}
+Let $x$ be a unit vector in $\mathbb C^n$, $P_x=xx^*$ and $\sigma$ a
+state on $\mathbb C^n$. The least mean pure trace distance between
+$P_x$ and $\sigma$ equals $\|P_x-\sigma\|_1/2$ precisely when
+\[
+ \sigma x\in\mathbb C x \qquad\text{or}\qquad
+ \dim(\mathbb C x+\operatorname{ran}\sigma)\le 2.
+\]
+\end{corollary}
+\begin{proof}
+The first condition implies commutation and the second bounds the rank
+of the difference by two. Corollary~\ref{cor:rank} proves sufficiency.
+
+Suppose equality holds and $\sigma x\notin\mathbb C x$. Every positive
+summand of $P_x$ has range in $\mathbb C x$, by testing against
+$x^\perp$. Thus in Theorem~\ref{thm:main} the remainder has this property
+and there is at least one moving pair. After a common change of phase
+its source is $x=a_t u+b_t v$. Let $\Pi_\pm$ project onto the strict
+spectral subspaces of $P_x-\sigma$. Then
+$a_t=\|\Pi_+x\|=:a$ and $b_t=\|\Pi_-x\|=:b$ for every moving pair.
+If $b=0$, every target of a moving pair lies in $x^\perp$, so $\sigma x\in\mathbb C x$,
+a contradiction. Hence all moving targets lie on the single ray generated by
+\[
+ (b/a)\Pi_+x+(a/b)\Pi_-x.
+\]
+Together with the remainder this gives the required dimension bound.
+\end{proof}
+
+\begin{example}
+In the standard basis of $\mathbb C^3$ take
+$\rho=P_{e_1}$ and $\sigma=I/3+(e_1e_2^*+e_2e_1^*)/6$.
+The symmetric and antisymmetric directions in the first two coordinates
+give eigenvalues $1/2$ and $1/6$, and the third gives $1/3$.
+Since $\sigma e_1$ has a nonzero second coordinate, Corollary~\ref{cor:pure}
+gives $W(\rho,\sigma)>\|\rho-\sigma\|_1/2$.
+\end{example}
+
+\begin{corollary}
+In each dimension $n\ge3$, the minimum mean pure trace distance between
+two states on $\mathbb C^n$ is not determined by their difference.
+\end{corollary}
+\begin{proof}
+Extend the example by zeros. Write $\Delta=\rho-\sigma=\Delta_+-\Delta_-$
+for its positive and negative parts. Their common trace $s$ is at most
+one, since $\operatorname{Tr}(\Pi_+\Delta)\le\operatorname{Tr}\rho$
+for the positive spectral projection $\Pi_+$. The commuting states
+$\Delta_\pm+(1-s)I/n$ have the same difference and attain the bound by
+Corollary~\ref{cor:rank}.
+\end{proof}
+
+\paragraph{Formal scope.}
+The Lean declaration \texttt{wasserstein\_eq\_traceNorm\_iff} in
+\href{https://github.com/the-omega-institute/trureturing/blob/eb2df226a001db96b9811a09f8b2bf89eee48a1d/D5/S3/Quantum/QuantumChannels/CouplingWassersteinEquality.lean#L892}{the equality source}
+proves the equivalence in Theorem~\ref{thm:main} for countable plans.
+Its conclusion identifies equality with the predicate
+\texttt{HasSpectralCertificate} in the same file.
+The countable
+\href{https://github.com/the-omega-institute/trureturing/blob/eb2df226a001db96b9811a09f8b2bf89eee48a1d/D5/S3/Quantum/QuantumChannels/CouplingWassersteinTriangleRefutation.lean#L32}{plan and cost definitions}
+allow zero weights, which can be discarded. The example after Theorem~1 and
+Sections 3 and 4 have written proofs.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{beatty} E.~Beatty and D.~Stilck Fran\c{c}a,
+\emph{Order $p$ quantum Wasserstein distances from couplings},
+\href{https://arxiv.org/abs/2402.16477v2}{arXiv:2402.16477v2} (2025).
+\href{https://doi.org/10.1007/s00023-025-01557-z}{Journal version}.
+\bibitem{oc} O.~Oreshkov and J.~Calsamiglia,
+\emph{Distinguishability measures between ensembles of quantum states},
+\href{https://arxiv.org/abs/0812.3832v4}{arXiv:0812.3832v4} (2009).
+\bibitem{fr} P.~E.~Frenkel,
+\emph{Integral formula for quantum relative entropy implies data processing inequality},
+\href{https://arxiv.org/abs/2208.12194v4}{arXiv:2208.12194v4} (2023).
+\bibitem{bc} S.~M.~Barnett and S.~Croke, \emph{Quantum state discrimination},
+\href{https://arxiv.org/abs/0810.1970v1}{arXiv:0810.1970v1} (2008).
+\bibitem{higham} N.~Higham,
+\href{https://nhigham.com/2023/06/01/what-is-the-schur-complement-of-a-matrix/}{\emph{What Is the Schur Complement of a Matrix?}},
+1 June 2023, Generalized Schur Complement, Theorem~1.
+\bibitem{mart} P.~Martinetti,
+\emph{Towards a Monge-Kantorovich metric in noncommutative geometry},
+\href{https://arxiv.org/abs/1210.6573v1}{arXiv:1210.6573v1} (2012).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

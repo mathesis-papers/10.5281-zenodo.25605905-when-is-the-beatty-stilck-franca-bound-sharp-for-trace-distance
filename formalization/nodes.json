@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:beatty-stilck-franca-2024-eq62-trace-ground:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "eb2df226a001db96b9811a09f8b2bf89eee48a1d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/eb2df226a001db96b9811a09f8b2bf89eee48a1d/D5/S3/Quantum/QuantumChannels/CouplingWassersteinEquality.lean#L892"
+      },
+      "lineage": "collected:beatty-stilck-franca-2024-eq62-trace-ground:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "beatty-stilck-franca-2024-eq62-trace-ground",
+      "scope": "in_scope",
+      "statement": "For states $\\rho,\\sigma$ on $\\mathbb C^n$, write $P_x=xx^*$ for unit $x$, $\\Delta=\\rho-\\sigma$, and let $E_+$ and $E_-$ be its strictly\npositive and strictly negative spectral subspaces. For $0<t\\le 1$ set\n$a_t=\\sqrt{(1+t)/2}$ and $b_t=\\sqrt{(1-t)/2}$.\nThe least mean pure trace distance satisfies\n $W(\\rho,\\sigma)=\\tfrac12\\|\\Delta\\|_1$ if and only if\nthere exist a common positive semidefinite matrix $R$ and a finite (possibly empty) list of\nweights $w_i>0$, parameters $0<t_i\\le1$, and unit vectors\n$u_i\\in E_+$, $v_i\\in E_-$ such that\n\\[\n \\rho=R+\\sum_i w_iP_{a_{t_i}u_i+b_{t_i}v_i},\\qquad\n \\sigma=R+\\sum_i w_iP_{b_{t_i}u_i+a_{t_i}v_i}.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "When is the Beatty–Stilck França bound sharp for trace distance?",
+      "toolchain": null,
+      "version": 1,
+      "work": "beatty-stilck-franca-2024-eq62-trace-ground"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:beatty-stilck-franca-2024-eq62-trace-ground:1:s2",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "eb2df226a001db96b9811a09f8b2bf89eee48a1d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/eb2df226a001db96b9811a09f8b2bf89eee48a1d/D5/S3/Quantum/QuantumChannels/CouplingWassersteinEquality.lean#L892"
+      },
+      "lineage": "collected:beatty-stilck-franca-2024-eq62-trace-ground:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "beatty-stilck-franca-2024-eq62-trace-ground",
+      "scope": "in_scope",
+      "statement": "For distinct states $\\rho,\\sigma$ on $\\mathbb C^n$, write their matrices\non $\\operatorname{ran}(\\rho-\\sigma)\\oplus\\ker(\\rho-\\sigma)$ as\n\\[\n \\rho=\\begin{pmatrix}A&B\\\\B^*&C\\end{pmatrix},\\qquad\n \\sigma=\\begin{pmatrix}A'&B\\\\B^*&C\\end{pmatrix}.\n\\]\nLet $C^\\dagger$ invert $C$ on its range and vanish on its kernel.\nPut $F=BC^\\dagger B^*$, $X=A-F$ and $Y=A'-F$. Then $X,Y$ are positive\nsemidefinite with common trace $m>0$. The minimum mean pure trace\ndistance equals the trace distance for $\\rho,\\sigma$ if and only if\nit does for $X/m,Y/m$ on $\\operatorname{ran}(\\rho-\\sigma)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "When is the Beatty–Stilck França bound sharp for trace distance?",
+      "toolchain": null,
+      "version": 1,
+      "work": "beatty-stilck-franca-2024-eq62-trace-ground"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:beatty-stilck-franca-2024-eq62-trace-ground:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "eb2df226a001db96b9811a09f8b2bf89eee48a1d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/eb2df226a001db96b9811a09f8b2bf89eee48a1d/D5/S3/Quantum/QuantumChannels/CouplingWassersteinEquality.lean#L892"
+      },
+      "lineage": "collected:beatty-stilck-franca-2024-eq62-trace-ground:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "beatty-stilck-franca-2024-eq62-trace-ground",
+      "scope": "in_scope",
+      "statement": "For states $\\rho,\\sigma$ on $\\mathbb C^n$, the least mean pure trace\ndistance equals $\\|\\rho-\\sigma\\|_1/2$ if\n$\\operatorname{rank}(\\rho-\\sigma)\\le2$ or if $\\rho\\sigma=\\sigma\\rho$.\nFor distinct states, an optimal plan with exactly one pair of unequal\npure projectors exists if and only if $\\operatorname{rank}(\\rho-\\sigma)=2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "When is the Beatty–Stilck França bound sharp for trace distance?",
+      "toolchain": null,
+      "version": 1,
+      "work": "beatty-stilck-franca-2024-eq62-trace-ground"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:beatty-stilck-franca-2024-eq62-trace-ground:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "eb2df226a001db96b9811a09f8b2bf89eee48a1d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/eb2df226a001db96b9811a09f8b2bf89eee48a1d/D5/S3/Quantum/QuantumChannels/CouplingWassersteinEquality.lean#L892"
+      },
+      "lineage": "collected:beatty-stilck-franca-2024-eq62-trace-ground:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "beatty-stilck-franca-2024-eq62-trace-ground",
+      "scope": "in_scope",
+      "statement": "Let $x$ be a unit vector in $\\mathbb C^n$, $P_x=xx^*$ and $\\sigma$ a\nstate on $\\mathbb C^n$. The least mean pure trace distance between\n$P_x$ and $\\sigma$ equals $\\|P_x-\\sigma\\|_1/2$ precisely when\n\\[\n \\sigma x\\in\\mathbb C x \\qquad\\text{or}\\qquad\n \\dim(\\mathbb C x+\\operatorname{ran}\\sigma)\\le 2.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "When is the Beatty–Stilck França bound sharp for trace distance?",
+      "toolchain": null,
+      "version": 1,
+      "work": "beatty-stilck-franca-2024-eq62-trace-ground"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:beatty-stilck-franca-2024-eq62-trace-ground:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "eb2df226a001db96b9811a09f8b2bf89eee48a1d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/eb2df226a001db96b9811a09f8b2bf89eee48a1d/D5/S3/Quantum/QuantumChannels/CouplingWassersteinEquality.lean#L892"
+      },
+      "lineage": "collected:beatty-stilck-franca-2024-eq62-trace-ground:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "beatty-stilck-franca-2024-eq62-trace-ground",
+      "scope": "in_scope",
+      "statement": "In each dimension $n\\ge3$, the minimum mean pure trace distance between\ntwo states on $\\mathbb C^n$ is not determined by their difference.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "When is the Beatty–Stilck França bound sharp for trace distance?",
+      "toolchain": null,
+      "version": 1,
+      "work": "beatty-stilck-franca-2024-eq62-trace-ground"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "beatty-stilck-franca-2024-eq62-trace-ground",
+  "revision": 1,
+  "problem_ids": [
+    "beatty-stilck-franca-2024-eq62-trace-ground"
+  ],
+  "topic": "Equality in the order-one pure trace-distance coupling bound",
+  "title": "When is the Beatty–Stilck França bound sharp for trace distance?",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "For the open problem of Beatty and Stilck França (Sec. IV.A, p. 15, after Eq. (62), arXiv:2402.16477v2), we prove that order-one transport with pure-state trace distance attains its dual bound in finite dimension exactly when the states share a positive semidefinite remainder and the remaining mass moves in pairs with swapped amplitudes. Each swap uses one unit vector in the strictly positive spectral subspace of the difference and one in the strictly negative spectral subspace. For distinct states, an optimal plan with just one moving pair exists exactly when their difference has rank two. With one pure state, equality holds exactly when the states commute or their joint support has dimension at most two.",
+  "summary": "The Lean declaration wasserstein_eq_traceNorm_iff proves the spectral criterion in Theorem 1. Written proofs remove the kernel by a generalized Schur complement, characterize when a single moving pair suffices, classify equality with a pure marginal and exhibit unequal costs at fixed difference.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/eb2df226a001db96b9811a09f8b2bf89eee48a1d/D5/S3/Quantum/QuantumChannels/CouplingWassersteinEquality.lean#L892"
+}

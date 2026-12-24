@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 76065,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "8629754df5ff09054b8f108fc91b6cba3f09cba0c72c6e8d49a4c7393e2b1015",
+      "sha256": "8629754df5ff09054b8f108fc91b6cba3f09cba0c72c6e8d49a4c7393e2b1015"
+    },
+    "source": {
+      "bytes": 7963,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "feaeccf1c01669a4c4e068e3741b6e1784e6cc39df0bd0dac83307c96094bad8",
+      "sha256": "feaeccf1c01669a4c4e068e3741b6e1784e6cc39df0bd0dac83307c96094bad8"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "For the open problem of Beatty and Stilck França (Sec. IV.A, p. 15, after Eq. (62), arXiv:2402.16477v2), we prove that order-one transport with pure-state trace distance attains its dual bound in finite dimension exactly when the states share a positive semidefinite remainder and the remaining mass moves in pairs with swapped amplitudes. Each swap uses one unit vector in the strictly positive spectral subspace of the difference and one in the strictly negative spectral subspace. For distinct states, an optimal plan with just one moving pair exists exactly when their difference has rank two. With one pure state, equality holds exactly when the states commute or their joint support has dimension at most two.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "eb2df226a001db96b9811a09f8b2bf89eee48a1d",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/eb2df226a001db96b9811a09f8b2bf89eee48a1d/D5/S3/Quantum/QuantumChannels/CouplingWassersteinEquality.lean#L892"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 76065,
+      "sha256": "8629754df5ff09054b8f108fc91b6cba3f09cba0c72c6e8d49a4c7393e2b1015",
+      "url": "/api/v1/collected-papers/beatty-stilck-franca-2024-eq62-trace-ground/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-24T15:29:31.974183468Z",
+    "record": "beatty-stilck-franca-2024-eq62-trace-ground",
+    "repository_name": "10.5281-zenodo.25605905-when-is-the-beatty-stilck-franca-bound-sharp-for-trace-distance",
+    "source": {
+      "bytes": 7963,
+      "sha256": "feaeccf1c01669a4c4e068e3741b6e1784e6cc39df0bd0dac83307c96094bad8",
+      "url": "/api/v1/collected-papers/beatty-stilck-franca-2024-eq62-trace-ground/files/source?version=1"
+    },
+    "title": "When is the Beatty–Stilck França bound sharp for trace distance?",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-24T15:29:31.974183468Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "beatty-stilck-franca-2024-eq62-trace-ground"
+  }
+}
