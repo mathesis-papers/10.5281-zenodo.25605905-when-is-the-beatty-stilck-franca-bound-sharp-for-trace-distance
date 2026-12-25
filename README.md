@@ -5,13 +5,15 @@
 For the open problem of Beatty and Stilck França (Sec. IV.A, p. 15, after Eq. (62), arXiv:2402.16477v2), we prove that order-one transport with pure-state trace distance attains its dual bound in finite dimension exactly when the states share a positive semidefinite remainder and the remaining mass moves in pairs with swapped amplitudes. Each swap uses one unit vector in the strictly positive spectral subspace of the difference and one in the strictly negative spectral subspace. For distinct states, an optimal plan with just one moving pair exists exactly when their difference has rank two. With one pure state, equality holds exactly when the states commute or their joint support has dimension at most two.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25605906](https://doi.org/10.5281/zenodo.25605906)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25605905](https://doi.org/10.5281/zenodo.25605905)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [beatty-stilck-franca-2024-eq62-trace-ground](https://mathesis-omega-research.apps.chrono-ai.fun/papers/beatty-stilck-franca-2024-eq62-trace-ground?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). When is the Beatty–Stilck França bound sharp for trace distance?. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/beatty-stilck-franca-2024-eq62-trace-ground?version=1
+Haobo Ma, Wenlin Zhang (2026). When is the Beatty–Stilck França bound sharp for trace distance?. Mathesis, version 1. https://doi.org/10.5281/zenodo.25605906
 
 ## Statement progress
 
